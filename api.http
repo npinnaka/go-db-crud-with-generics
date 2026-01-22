@@ -1,0 +1,70 @@
+### API Requests
+
+@base_url = http://localhost:8888
+
+### Users API
+
+### Create User
+POST {{base_url}}/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+### Get User by ID
+# @name getUser
+GET {{base_url}}/users?id=6c58a587-1305-4d9e-857e-c4a59028d761
+
+### List All Users
+GET {{base_url}}/users/all
+
+### Update User
+PUT {{base_url}}/users
+Content-Type: application/json
+
+{
+  "id": "USER_ID_HERE",
+  "name": "John Updated",
+  "email": "john.updated@example.com"
+}
+
+### Delete User
+DELETE {{base_url}}/users?id=USER_ID_HERE
+
+---
+
+### Orders API
+
+### Create Order
+POST {{base_url}}/orders
+Content-Type: application/json
+
+{
+  "user_id": "USER_ID_HERE",
+  "total": "99.99",
+  "status": "pending"
+}
+
+### Get Order by ID
+GET {{base_url}}/orders?id=ORDER_ID_HERE
+
+### List All Orders
+GET {{base_url}}/orders/all
+
+### List Orders by User ID
+GET {{base_url}}/orders/all?user_id=USER_ID_HERE
+
+### Update Order
+PUT {{base_url}}/orders
+Content-Type: application/json
+
+{
+  "id": "ORDER_ID_HERE",
+  "total": "105.50",
+  "status": "shipped"
+}
+
+### Delete Order
+DELETE {{base_url}}/orders?id=ORDER_ID_HERE

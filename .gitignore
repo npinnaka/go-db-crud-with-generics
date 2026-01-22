@@ -1,0 +1,23 @@
+# Binaries
+app
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Dependency directories
+vendor/
+
+# Environment variables
+.env
+
+# SQLC generated files (optional, but often kept in repo)
+# internal/db/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
